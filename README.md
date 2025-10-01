@@ -1,0 +1,8 @@
+[about.html](https://github.com/user-attachments/files/22648730/about.html)
+[contact.html](https://github.com/user-attachments/files/22648731/contact.html)[vision.html](https://github.com/user-attachments/files/22648740/vision.html)
+[styles.css](https://github.com/user-attachments/files/22648739/styles.css)
+[scripts.js](https://github.com/user-attachments/files/22648737/scripts.js)
+[products.html](https://github.com/user-attachments/files/22648736/products.html)
+[philosophy.html](https://github.com/user-attachments/files/22648735/philosophy.html)
+[legal.html](https://github.com/user-attachments/files/22648734/legal.html)
+[index.html](https://github.com/user-attachments/files/22648732/index.html)
